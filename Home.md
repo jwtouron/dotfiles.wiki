@@ -1,6 +1,6 @@
 # Installation
 
-```shell
+```bash
 git clone --bare git@github.com:jwtouron/dotfiles.git "$HOME/.local/share/dotfiles"
 alias config='git --git-dir="$HOME/.local/share/dotfiles" --work-tree=$HOME'
 config remote rm origin
